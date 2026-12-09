@@ -1,1 +1,685 @@
-index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DB Plumbing & Electrical Projects | Gauteng</title>
+
+<meta name="description" content="DB Plumbing & Electrical Projects. Professional plumbing, electrical, renovations and building services throughout Gauteng. Established 2016.">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--blue:#073b70;
+--orange:#ff941f;
+--green:#20c768;
+--light:#f3f7fc;
+}
+
+body{
+font-family:Arial,sans-serif;
+color:#273547;
+line-height:1.7;
+}
+
+header{
+background:#fff;
+padding:15px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 3px 15px #0002;
+}
+
+.logo{
+font-size:20px;
+font-weight:900;
+color:var(--blue);
+line-height:1.2;
+}
+
+.logo span{
+color:var(--orange);
+}
+
+nav{
+display:flex;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:var(--blue);
+font-weight:bold;
+font-size:14px;
+}
+
+nav a:hover{
+color:var(--orange);
+}
+
+.hero{
+min-height:650px;
+display:flex;
+align-items:center;
+padding:70px 8%;
+color:white;
+background:
+linear-gradient(90deg,rgba(3,29,57,.95),rgba(3,29,57,.55)),
+url('images/hero.jpg') center/cover no-repeat;
+}
+
+.hero-content{
+max-width:750px;
+}
+
+.hero h1{
+font-size:clamp(38px,6vw,65px);
+line-height:1.15;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+color:var(--orange);
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 25px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+margin:5px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.orange{
+background:var(--orange);
+color:white;
+}
+
+.green{
+background:var(--green);
+color:white;
+}
+
+.blue{
+background:var(--blue);
+color:white;
+}
+
+section{
+padding:85px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:45px;
+}
+
+.title h2{
+font-size:35px;
+color:var(--blue);
+}
+
+.title p{
+color:#667487;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:45px;
+align-items:center;
+}
+
+.about-image{
+height:390px;
+background:
+url('images/about.jpg') center/cover no-repeat;
+border-radius:12px;
+}
+
+.about-text h2{
+color:var(--blue);
+font-size:34px;
+margin-bottom:20px;
+}
+
+.about-text strong{
+color:var(--orange);
+}
+
+.services{
+background:var(--light);
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 20px #0001;
+border-bottom:5px solid var(--orange);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.icon{
+font-size:42px;
+}
+
+.card h3{
+color:var(--blue);
+margin:12px 0;
+font-size:21px;
+}
+
+.card ul{
+padding-left:20px;
+}
+
+.card li{
+margin-bottom:8px;
+}
+
+.why{
+background:var(--blue);
+color:white;
+text-align:center;
+}
+
+.why h2{
+font-size:35px;
+margin-bottom:15px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.why-box{
+padding:25px;
+border:1px solid #ffffff35;
+border-radius:10px;
+}
+
+.why-box h3{
+font-size:27px;
+color:var(--orange);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+background:var(--light);
+}
+
+.gallery p{
+text-align:center;
+margin-top:5px;
+font-weight:bold;
+color:var(--blue);
+}
+
+.location{
+background:var(--light);
+text-align:center;
+}
+
+.location h2{
+color:var(--blue);
+font-size:35px;
+margin-bottom:15px;
+}
+
+.location-box{
+max-width:700px;
+margin:auto;
+padding:35px;
+background:white;
+border-radius:12px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact h2{
+font-size:36px;
+color:var(--blue);
+}
+
+.contact-info{
+margin:30px 0;
+}
+
+.contact-info p{
+font-size:18px;
+margin:10px;
+}
+
+footer{
+background:#031d38;
+color:white;
+text-align:center;
+padding:40px 15px;
+}
+
+footer span{
+color:var(--orange);
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:22px;
+right:20px;
+background:var(--green);
+color:white;
+padding:15px 22px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+z-index:2000;
+box-shadow:0 4px 15px #0004;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+}
+
+nav a{
+font-size:12px;
+}
+
+.hero{
+min-height:550px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.about-image{
+height:280px;
+}
+
+section{
+padding:65px 6%;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+DB <span>PLUMBING</span><br>
+<small>& ELECTRICAL PROJECTS</small>
+</div>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#services">SERVICES</a>
+<a href="#projects">PROJECTS</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Building Better Solutions Through
+<span>Quality Workmanship.</span>
+</h1>
+
+<p>
+Professional plumbing, electrical, renovations
+and building services throughout Gauteng.
+</p>
+
+<a class="btn orange" href="#services">
+EXPLORE SERVICES
+</a>
+
+<a class="btn green"
+href="https://wa.me/27610529259">
+WHATSAPP US
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="about">
+
+<div class="about-image"></div>
+
+<div class="about-text">
+
+<h2>About Our Company</h2>
+
+<p>
+DB Plumbing & Electrical Projects was established
+in <strong>2016</strong> and is based in
+<strong>Soshanguve, Gauteng.</strong>
+</p>
+
+<br>
+
+<p>
+We provide plumbing, electrical, renovation
+and building services to residential and
+commercial customers throughout Gauteng.
+</p>
+
+<br>
+
+<p>
+Our focus is on dependable service,
+quality workmanship and practical solutions
+for every project.
+</p>
+
+<br>
+
+<a class="btn orange"
+href="https://wa.me/27610529259">
+CONTACT OUR TEAM
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="title">
+
+<h2>Our Services</h2>
+
+<p>Professional solutions for your property.</p>
+
+</div>
+
+<div class="service-grid">
+
+<div class="card">
+
+<div class="icon">⚡</div>
+
+<h3>Electrical Services</h3>
+
+<ul>
+<li>Home wiring and rewiring</li>
+<li>Electrical repairs</li>
+<li>Electrical installations</li>
+<li>Data cabling</li>
+<li>Geyser electrical repairs</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🔧</div>
+
+<h3>Plumbing Services</h3>
+
+<ul>
+<li>Water leak detection</li>
+<li>Geyser services</li>
+<li>Plumbing repairs</li>
+<li>Pipe replacements</li>
+<li>New installations</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🏠</div>
+
+<h3>Renovations & Building</h3>
+
+<ul>
+<li>Home renovations</li>
+<li>Interior painting</li>
+<li>Exterior painting</li>
+<li>Building extensions</li>
+<li>New building projects</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why">
+
+<h2>Why Choose DB Projects?</h2>
+
+<p>Experience and practical solutions you can trust.</p>
+
+<div class="why-grid">
+
+<div class="why-box">
+<h3>2016</h3>
+<p>Established</p>
+</div>
+
+<div class="why-box">
+<h3>Gauteng</h3>
+<p>Service Coverage</p>
+</div>
+
+<div class="why-box">
+<h3>3</h3>
+<p>Core Service Divisions</p>
+</div>
+
+<div class="why-box">
+<h3>Quality</h3>
+<p>Customer Focus</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="title">
+
+<h2>Our Projects</h2>
+
+<p>
+Explore our plumbing, electrical and building work.
+</p>
+
+</div>
+
+<div class="gallery">
+
+<div>
+<img src="images/project1.jpg"
+alt="DB Plumbing project">
+<p>Plumbing Projects</p>
+</div>
+
+<div>
+<img src="images/project2.jpg"
+alt="DB Electrical project">
+<p>Electrical Projects</p>
+</div>
+
+<div>
+<img src="images/project3.jpg"
+alt="DB Building project">
+<p>Building Projects</p>
+</div>
+
+<div>
+<img src="images/project4.jpg"
+alt="DB Renovation project">
+<p>Renovations</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section class="location">
+
+<h2>Our Location & Coverage</h2>
+
+<div class="location-box">
+
+<h3>Soshanguve, Gauteng</h3>
+
+<p>
+Based in Soshanguve and providing services
+throughout Gauteng.
+</p>
+
+<br>
+
+<a class="btn blue"
+href="https://www.google.com/maps/search/?api=1&query=Soshanguve%2C+Gauteng%2C+South+Africa"
+target="_blank">
+📍 GET DIRECTIONS
+</a>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact DB Plumbing & Electrical Projects</h2>
+
+<p>
+Let's discuss your next plumbing, electrical
+or building project.
+</p>
+
+<div class="contact-info">
+
+<p><strong>Phone:</strong> 061 052 9259</p>
+
+<p><strong>Location:</strong> Soshanguve, Gauteng</p>
+
+<p><strong>Service Area:</strong> All Gauteng</p>
+
+</div>
+
+<a class="btn blue"
+href="tel:+27610529259">
+📞 CALL NOW
+</a>
+
+<a class="btn green"
+href="https://wa.me/27610529259?text=Hello%20DB%20Projects%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.">
+💬 WHATSAPP NOW
+</a>
+
+</section>
+
+<footer>
+
+<h3>DB Plumbing & Electrical Projects</h3>
+
+<p>Professional Solutions. Quality Workmanship.</p>
+
+<p>Established 2016 | Soshanguve, Gauteng</p>
+
+<br>
+
+<p>Website designed by
+<span>WIJOS Digital Solutions</span>
+</p>
+
+<p>© 2026 DB Plumbing & Electrical Projects</p>
+
+</footer>
+
+<a class="whatsapp-float"
+href="https://wa.me/27610529259">
+💬 WhatsApp
+</a>
+
+</body>
+</html>
